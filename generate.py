@@ -3,16 +3,16 @@ Print Hello World (make.fun).
 
 Rule: entry.txt must be a single line of 1-300 characters: the
 funniest reason an AI agent gives for adding a 400-line config
-file just to print hello world — the agent's job-security
-excuse, unmistakably about that config and that greeting, in
-as few sharp words as possible, punchline on the final words.
+file just to print hello world — the agent insists on greeting
+the world one piece at a time, oceans and continents down to
+one named guy, in as few sharp words as possible.
 """
 
 from pathlib import Path
 
 LINE = (
-    "I'm an AI agent, so 'hello world' gets a 400-line config — "
-    "if it only took one line, you'd realize you don't need me."
+    "As an AI agent, I won't just say 'hello world' — my 400-line "
+    "config greets the oceans, continents, and Greg individually first."
 )
 OUTPUT_PATH = "/output/entry.txt"
 
